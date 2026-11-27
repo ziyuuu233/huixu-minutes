@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>会序 · 会议纪要与任务跟踪</title>
+<meta name="description" content="把会议讨论一键转成规范纪要、待办清单、任务看板与甘特图，并自动追踪逾期。" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="rail">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="3" y="4" width="26" height="24" rx="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M9 12h8M9 17h14M9 22h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="24" cy="12" r="3.2" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <b>会序</b>
+          <span>纪要与任务台</span>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="主导航"></nav>
+
+      <div class="rail-sec">
+        <div class="rail-head">
+          <span>我的会议</span>
+          <button class="mini" data-act="new-meeting" title="新建会议">＋</button>
+        </div>
+        <div class="meeting-list" id="meeting-list"></div>
+      </div>
+
+      <div class="rail-foot">
+        <button class="ghost" data-act="data">备份 / 恢复数据</button>
+        <div class="storage-note" id="storage-note">本地存储 · 自动保存</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar" id="topbar"></header>
+      <div class="viewport" id="viewport"></div>
+    </main>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div id="overlay"></div>
+
+  <script src="config.local.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
