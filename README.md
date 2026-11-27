@@ -2,7 +2,8 @@
 
 把一次散乱的会议讨论，变成可归档的规范纪要、可跟踪的待办清单与可视化排期，并把"谁该在什么时候交什么"持续追到完成为止。面向社团、项目组、学生组织的例会场景。
 
-- 在线体验：https://huixu-minutes.app.workbuddy.host/?sharecode=6OBEU6JVWD
+- 在线体验：https://ziyuuu233.github.io/huixu-minutes/
+- 另一份部署（含预置密钥）：https://huixu-minutes.app.workbuddy.host/?sharecode=6OBEU6JVWD
 - 纯前端、零依赖、单页应用，直接用浏览器打开即可运行
 
 ## 功能
@@ -82,6 +83,8 @@ cp config.example.js config.local.js
 ```
 
 `config.local.js` 已在 `.gitignore` 中，不会进入仓库。也可以跳过这一步，直接在页面「AI 增强 → 云端模型设置」里填写，密钥只存在本机 localStorage。不配置密钥时，应用使用本地规则引擎，功能完整可用。
+
+> GitHub Pages 版本按此设计**不含密钥**，因此那份线上地址打开后走本地规则引擎；想在那儿试 AI 增强，在页面里填自己的 key 即可。控制台里 `config.local.js` 的 404 属预期行为，不影响使用。
 
 ## 目录结构
 
